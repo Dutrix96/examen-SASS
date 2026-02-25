@@ -1,0 +1,25 @@
+//VARIABLES
+
+//botones
+$btn-color: (
+error: red,
+warning: yellow,
+accepted: green, 
+normal: blue
+);
+
+//Sombra y borde
+$shadow: #888; 
+$radius: 0.4rem; 
+
+//colores tabla
+$col-par: #CCCCCC;
+$col-impar: #888888;
+
+//colores estados
+
+$success-bg: rgb(41, 134, 56);
+$warning-bg: rgb(144, 158, 21);
+$danger-bg: rgb(87, 34, 34);
+$info-bg: rgb(33, 56, 85);
+$default-bg: rgb(138, 119, 138);

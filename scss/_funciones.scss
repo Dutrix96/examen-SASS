@@ -1,0 +1,7 @@
+@function colum-color($num) {
+  @if ($num % 2==0) {
+    @return $col-par;
+  } @else {
+    @return $col-impar;
+  }
+}

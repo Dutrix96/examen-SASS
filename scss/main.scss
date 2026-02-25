@@ -1,0 +1,61 @@
+@import "variables";
+@import "funciones"; //con el use no me va gema
+@import "mixin";
+
+//TABLA
+table{
+    border-collapse: collapse;
+
+    th, td {
+        border: 1px solid black;
+        padding: 1rem;
+    }
+}
+
+//la magia: colorear columna
+@for $i from 1 through 4 {
+    table th:nth-child(#{$i}),
+    table td:nth-child(#{$i}) {
+        background-color: colum-color($i);
+    }
+}
+
+//BOTONES
+.btn {
+    display: inline-block;
+    padding: 0.5rem;
+    border-radius: $radius;
+    text-align: center;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+
+    &:hover {
+        box-shadow: 0 0 8px $shadow;
+    }
+
+    &:active{
+        background-color: rgb(197, 101, 11);
+        color: white;
+    }
+}
+
+@each $name, $color in $btn-color {
+    .btn-#{$name} {
+        background-color: $color;
+    }
+}
+
+//ESTADOS esta parte esta fatal gema, lo he hecho muy arcaico y muy mal
+.tag-list {
+    padding: 0;
+    margin: 0;
+}
+.tag-list li{
+    @include tag-style($default-bg);
+}
+
+.tag-list .tag-success { @include tag-style($success-bg);}
+.tag-list .tag-warning { @include tag-style($warning-bg);}
+.tag-list .tag-danger { @include tag-style($danger-bg);}
+.tag-list .tag-info { @include tag-style($info-bg);}

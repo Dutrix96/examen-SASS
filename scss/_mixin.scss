@@ -1,0 +1,10 @@
+@mixin tag-style($bg) {
+  padding: 8px 12px;
+  margin: 5px 0;
+  list-style: none;
+  border-radius: 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+  width: fit-content;
+  background-color: $bg;
+}

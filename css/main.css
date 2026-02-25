@@ -1,0 +1,122 @@
+table {
+  border-collapse: collapse;
+}
+table th, table td {
+  border: 1px solid black;
+  padding: 1rem;
+}
+
+table th:nth-child(1),
+table td:nth-child(1) {
+  background-color: #888888;
+}
+
+table th:nth-child(2),
+table td:nth-child(2) {
+  background-color: #CCCCCC;
+}
+
+table th:nth-child(3),
+table td:nth-child(3) {
+  background-color: #888888;
+}
+
+table th:nth-child(4),
+table td:nth-child(4) {
+  background-color: #CCCCCC;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.5rem;
+  border-radius: 0.4rem;
+  text-align: center;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+}
+.btn:hover {
+  box-shadow: 0 0 8px #888;
+}
+.btn:active {
+  background-color: rgb(197, 101, 11);
+  color: white;
+}
+
+.btn-error {
+  background-color: red;
+}
+
+.btn-warning {
+  background-color: yellow;
+}
+
+.btn-accepted {
+  background-color: green;
+}
+
+.btn-normal {
+  background-color: blue;
+}
+
+.tag-list {
+  padding: 0;
+  margin: 0;
+}
+
+.tag-list li {
+  padding: 8px 12px;
+  margin: 5px 0;
+  list-style: none;
+  border-radius: 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+  width: fit-content;
+  background-color: rgb(138, 119, 138);
+}
+
+.tag-list .tag-success {
+  padding: 8px 12px;
+  margin: 5px 0;
+  list-style: none;
+  border-radius: 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+  width: fit-content;
+  background-color: rgb(41, 134, 56);
+}
+
+.tag-list .tag-warning {
+  padding: 8px 12px;
+  margin: 5px 0;
+  list-style: none;
+  border-radius: 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+  width: fit-content;
+  background-color: rgb(144, 158, 21);
+}
+
+.tag-list .tag-danger {
+  padding: 8px 12px;
+  margin: 5px 0;
+  list-style: none;
+  border-radius: 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+  width: fit-content;
+  background-color: rgb(87, 34, 34);
+}
+
+.tag-list .tag-info {
+  padding: 8px 12px;
+  margin: 5px 0;
+  list-style: none;
+  border-radius: 20px;
+  font-weight: bold;
+  text-transform: uppercase;
+  width: fit-content;
+  background-color: rgb(33, 56, 85);
+}
+
+/*# sourceMappingURL=main.css.map */
